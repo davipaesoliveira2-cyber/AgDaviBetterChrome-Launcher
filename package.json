@@ -1,0 +1,21 @@
+{
+  "name": "agdavibetterchrome-launcher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^42.5.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "axios": "^1.18.1"
+  }
+}
